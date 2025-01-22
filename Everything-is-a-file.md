@@ -35,7 +35,9 @@ This will output if the program delivers anything other than the suspected resul
 
 ### Redirecting IO Streams
 File descriptors can be represented in numerical value before the modifier to control the IO stream to redirect
+
 Stdout is represetneted with '1'before the '>'
+
 stderr is represented with '2' before the '>'
 * EG:
   * ls -l /etc/hosts /tmp/sosuchdir 2> example.txt
@@ -45,5 +47,7 @@ stderr is represented with '2' before the '>'
 ### pipes
 
 A pipe is represented by a | in linux
+
 A pipe will redirect stdout of one command into another
-pipes the output of a command into another command (allows for two or more commands to be run in a sequential order)
+
+**pipes the output of a command into another command (allows for two or more commands to be run in a sequential order)**
