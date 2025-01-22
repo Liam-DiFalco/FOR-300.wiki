@@ -6,7 +6,7 @@
 **Linux has many techniques to process file descriptors**
 * one technique is input and output redirection
 
-With a ternimal your keyboard sends a program input, and a program outputs data to the screen
+### With a ternimal your keyboard sends a program input, and a program outputs data to the screen
 
 **IO streams: Stdin, Stout, stderr**
 * Standard input in
@@ -32,3 +32,18 @@ Error and output share the same display target
 * this can make it difficult to decipher between stdout and stderr
 This will output if the program delivers anything other than the suspected result
 * figuring out the difference between the two can help massively with troubleshooting
+
+### Redirecting IO Streams
+File descriptors can be represented in numerical value before the modifier to control the IO stream to redirect
+Stdout is represetneted with '1'before the '>'
+stderr is represented with '2' before the '>'
+* EG:
+  * ls -l /etc/hosts /tmp/sosuchdir 2> example.txt
+  * cat example.txt
+    * "cannot access /tmp/nosuchdir/ file or directory does not exist"
+
+### pipes
+
+A pipe is represented by a | in linux
+A pipe will redirect stdout of one command into another
+pipes the output of a command into another command (allows for two or more commands to be run in a sequential order)
