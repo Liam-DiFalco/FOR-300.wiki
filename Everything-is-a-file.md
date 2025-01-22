@@ -14,7 +14,9 @@
 * Standard Error
 
 Stdin is how a program normally inputs data
+
 regular text output is stdout
+
 any errors produced are sent to stderr
 
 Most programs on the terminal output text
@@ -51,3 +53,4 @@ A pipe is represented by a | in linux
 A pipe will redirect stdout of one command into another
 
 **pipes the output of a command into another command (allows for two or more commands to be run in a sequential order)**
+
