@@ -54,3 +54,11 @@ A pipe will redirect stdout of one command into another
 
 **pipes the output of a command into another command (allows for two or more commands to be run in a sequential order)**
 
+### touch
+
+mkdir can be used to create firectories
+touch creates a file
+* touch file.txt
+you can copy files and directories with cp
+move files and directoires with mv
+* duh
