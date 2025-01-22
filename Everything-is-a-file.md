@@ -6,7 +6,7 @@
 **Linux has many techniques to process file descriptors**
 * one technique is input and output redirection
 
-### With a ternimal your keyboard sends a program input, and a program outputs data to the screen
+### With a terminalyour keyboard sends a program input, and a program outputs data to the screen
 
 **IO streams: Stdin, Stout, stderr**
 * Standard input in
@@ -38,11 +38,11 @@ This will output if the program delivers anything other than the suspected resul
 ### Redirecting IO Streams
 File descriptors can be represented in numerical value before the modifier to control the IO stream to redirect
 
-Stdout is represetneted with '1'before the '>'
+Stdout is represented with '1'before the '>'
 
 stderr is represented with '2' before the '>'
 * EG:
-  * ls -l /etc/hosts /tmp/sosuchdir 2> example.txt
+  * ls -l /etc/hosts /tmp/nosuchdir 2> example.txt
   * cat example.txt
     * "cannot access /tmp/nosuchdir/ file or directory does not exist"
 
